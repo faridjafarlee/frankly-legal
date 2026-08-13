@@ -1,0 +1,50 @@
+name: Frankly support request
+description: Report an app issue or share general feedback. This form is public.
+title: "[Support] "
+labels: [support]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping improve Frankly. This issue will be public.
+        Do not include receipts, Apple Account details, private conversations,
+        written reflections, or other personal information.
+  - type: dropdown
+    id: topic
+    attributes:
+      label: Topic
+      options:
+        - App behavior
+        - Restore purchases
+        - Billing or refund guidance
+        - Privacy controls
+        - Accessibility
+        - Translation
+        - General feedback
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Describe the issue without including personal or payment information.
+      placeholder: I expected… but instead…
+    validations:
+      required: true
+  - type: input
+    id: ios
+    attributes:
+      label: iOS version
+      placeholder: e.g. iOS 26.5
+  - type: input
+    id: app
+    attributes:
+      label: Frankly version
+      placeholder: e.g. 1.0.0
+  - type: checkboxes
+    id: public
+    attributes:
+      label: Privacy check
+      options:
+        - label: I have not included receipts, account details, private conversations, or other personal information.
+          required: true

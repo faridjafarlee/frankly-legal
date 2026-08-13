@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://faridjafarlee.github.io/frankly-legal/sitemap.xml
