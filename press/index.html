@@ -1,0 +1,409 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Frankly · Press kit</title>
+<meta name="description" content="Press kit for Frankly, an independent iPhone app: a pocket library of conversation card decks. 522 questions, nine decks, ten localizations, no account and no network required. Facts, deck list, stated limits and press contact.">
+<meta name="theme-color" content="#FBF8F4">
+<link rel="canonical" href="https://faridjafarlee.github.io/frankly-legal/press/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Frankly">
+<meta property="og:title" content="Frankly · Press kit">
+<meta property="og:description" content="Press kit for Frankly, an independent iPhone app: a pocket library of conversation card decks. 522 questions, nine decks, ten localizations, no account and no network required. Facts, deck list, stated limits and press contact.">
+<meta property="og:url" content="https://faridjafarlee.github.io/frankly-legal/press/">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Frankly · Press kit">
+<meta name="twitter:description" content="Press kit for Frankly, an independent iPhone app: a pocket library of conversation card decks. 522 questions, nine decks, ten localizations, no account and no network required. Facts, deck list, stated limits and press contact.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@600;700&family=Manrope:wght@400;500;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap">
+<style>
+/* Palette, type and radii are Frankly's own shipped design tokens
+   (CLAUDE.md §7 shell palette + deck themes), not a press-kit invention.
+   The kit should look like the product it documents. */
+:root{
+  --bg:#FBF8F4; --surf:#FFFFFF; --surf2:#F3EFEA;
+  --ink:#16131A; --mute:#6B6675; --line:#E7E0D8;
+  --brand:#6C5CE7; --brand2:#19C3B2; --lock:#B0A9BC;
+  --shadow:0 1px 2px rgba(22,19,26,.05), 0 8px 24px -12px rgba(22,19,26,.12);
+  --display:"Unbounded",system-ui,sans-serif;
+  --body:"Manrope",system-ui,-apple-system,sans-serif;
+  --serif:"Source Serif 4",Georgia,serif;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#0E0F13; --surf:#191B21; --surf2:#23252E;
+    --ink:#F4F2F7; --mute:#A29DAC; --line:#2C2F39;
+    --brand:#8B7CFF; --brand2:#3FD0C9; --lock:#7B7488;
+    --shadow:0 1px 2px rgba(0,0,0,.4), 0 8px 24px -12px rgba(0,0,0,.6);
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0E0F13; --surf:#191B21; --surf2:#23252E;
+  --ink:#F4F2F7; --mute:#A29DAC; --line:#2C2F39;
+  --brand:#8B7CFF; --brand2:#3FD0C9; --lock:#7B7488;
+  --shadow:0 1px 2px rgba(0,0,0,.4), 0 8px 24px -12px rgba(0,0,0,.6);
+}
+
+*{box-sizing:border-box}
+body{
+  background:var(--bg); color:var(--ink);
+  font-family:var(--body); font-size:17px; line-height:1.65;
+  -webkit-font-smoothing:antialiased; padding:0 24px 96px;
+}
+.wrap{max-width:820px;margin:0 auto}
+.prose{max-width:64ch}
+
+/* ---- masthead ---- */
+header{padding:72px 0 40px;border-bottom:1px solid var(--line)}
+.mark{display:flex;align-items:center;gap:14px;margin-bottom:26px}
+.glyph{
+  width:44px;height:44px;border-radius:12px;flex:none;
+  background:linear-gradient(135deg,var(--brand),var(--brand2));
+  display:grid;place-items:center;
+}
+.glyph svg{width:26px;height:26px}
+.wordmark{font-family:var(--display);font-weight:700;font-size:29px;letter-spacing:-.02em}
+h1{
+  font-family:var(--display);font-weight:600;
+  font-size:clamp(30px,4.4vw,42px);line-height:1.18;letter-spacing:-.025em;
+  margin:0 0 18px;text-wrap:balance;max-width:17ch;
+}
+.standfirst{font-size:19px;color:var(--mute);max-width:56ch;margin:0}
+.kicker{
+  font-size:11.5px;font-weight:700;letter-spacing:.13em;text-transform:uppercase;
+  color:var(--brand);margin:0 0 14px;
+}
+
+/* ---- facts strip ---- */
+.strip{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(132px,1fr));
+  gap:1px;background:var(--line);border:1px solid var(--line);
+  border-radius:14px;overflow:hidden;margin:36px 0 0;
+}
+.strip div{background:var(--surf);padding:16px 18px}
+.strip dt{font-size:11.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--mute);margin-bottom:5px}
+.strip dd{margin:0;font-size:17px;font-weight:700;font-variant-numeric:tabular-nums}
+
+/* ---- sections ---- */
+section{padding:52px 0;border-bottom:1px solid var(--line)}
+section:last-of-type{border-bottom:0}
+h2{
+  font-family:var(--display);font-weight:600;font-size:23px;
+  letter-spacing:-.015em;margin:0 0 20px;
+}
+h3{font-size:16px;font-weight:700;margin:0 0 6px;letter-spacing:-.005em}
+p{margin:0 0 18px}
+p:last-child{margin-bottom:0}
+a{color:var(--brand);text-underline-offset:3px;text-decoration-thickness:1px}
+a:focus-visible{outline:2px solid var(--brand);outline-offset:3px;border-radius:3px}
+
+/* ---- the cards: the product showing itself ---- */
+.cards{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(215px,1fr));
+  gap:16px;margin:0 0 26px;
+}
+.card{
+  border-radius:22px;padding:26px 22px;min-height:196px;
+  display:flex;flex-direction:column;justify-content:space-between;
+  box-shadow:var(--shadow);
+}
+.card q{
+  font-family:var(--serif);font-size:19px;line-height:1.42;
+  quotes:none;display:block;
+}
+.card .meta{
+  font-size:10.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;
+  opacity:.72;margin-top:20px;
+}
+/* Real deck gradients, ink included, straight from src/design-system/tokens/deck-themes.ts */
+.c-fresh{background:linear-gradient(160deg,#E4F3EC,#D2EAF0 52%,#DDF0DC);color:#143A33}
+.c-dusk {background:linear-gradient(160deg,#241019,#5E2138 52%,#A8492F);color:#FFEDE4}
+.c-sand {background:linear-gradient(160deg,#EEE8D8,#DED6BD 52%,#CFC6A6);color:#3C3A2C}
+
+/* ---- distinctives ---- */
+.pillars{display:grid;gap:22px}
+.pillar{display:grid;grid-template-columns:104px 1fr;gap:20px;align-items:start}
+.pillar .label{
+  font-family:var(--display);font-weight:600;font-size:12.5px;
+  letter-spacing:.06em;text-transform:uppercase;color:var(--brand);
+  padding-top:3px;
+}
+.pillar p{font-size:16px;color:var(--mute);margin:0}
+
+/* ---- tables ---- */
+.scroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
+table{border-collapse:collapse;width:100%;font-size:15px;min-width:460px}
+caption{text-align:left;color:var(--mute);font-size:14px;padding-bottom:12px}
+th,td{text-align:left;padding:11px 14px 11px 0;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:11.5px;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--mute)}
+td.num{font-variant-numeric:tabular-nums;white-space:nowrap}
+tbody tr:last-child td{border-bottom:0}
+.free{
+  display:inline-block;font-size:10.5px;font-weight:700;letter-spacing:.06em;
+  text-transform:uppercase;color:var(--brand2);border:1px solid currentColor;
+  border-radius:999px;padding:1px 8px;
+}
+
+/* ---- misc ---- */
+.note{
+  background:var(--surf2);border-radius:14px;padding:20px 22px;
+  font-size:15px;color:var(--mute);
+}
+.note strong{color:var(--ink)}
+ul.clean{list-style:none;padding:0;margin:0;display:grid;gap:10px}
+ul.clean li{padding-left:18px;position:relative;font-size:16px}
+ul.clean li::before{
+  content:"";position:absolute;left:0;top:.62em;width:6px;height:6px;border-radius:50%;
+  background:var(--brand2);
+}
+footer{padding:46px 0 0;color:var(--mute);font-size:14.5px}
+footer .wordmark{font-size:17px;color:var(--ink);margin-bottom:10px}
+</style>
+<style>
+/* Small additions for the hosted page only: the kit is otherwise byte-identical
+   to the reviewed asset in the app repository. */
+.sitelink{max-width:1080px;margin:0 auto;padding:22px 28px 0;font:500 15px/1.5 Manrope,system-ui,sans-serif}
+.sitelink a{color:var(--mute);text-decoration:none;border-bottom:1px solid var(--line)}
+.sitelink a:hover,.sitelink a:focus{color:var(--ink)}
+</style>
+</head>
+<body>
+<p class="sitelink"><a href="../">← Frankly · legal &amp; support</a></p>
+<div class="wrap">
+
+<header>
+  <div class="mark">
+    <span class="glyph" aria-hidden="true">
+      <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M10.6 3.2c2.2 0 3.6 1.7 3.6 3.9 0 1.5-.7 2.9-1.6 4 .9 1.1 1.6 2.5 1.6 4 0 2.2-1.4 3.9-3.6 3.9-3 0-5.4-3.5-5.4-7.9s2.4-7.9 5.4-7.9Z"/>
+        <path d="M13.4 3.2c3 0 5.4 3.5 5.4 7.9s-2.4 7.9-5.4 7.9"/>
+      </svg>
+    </span>
+    <span class="wordmark">Frankly</span>
+  </div>
+
+  <p class="kicker">Press kit · Updated 26 August 2026</p>
+  <h1>The conversations you keep meaning to have.</h1>
+  <p class="standfirst">
+    A pocket library of conversation card decks for iPhone. It needs no network at all, deals
+    one question at a time instead of handing you a list, and every question &mdash; not just the
+    interface &mdash; exists in ten language editions. Nine decks, 522 questions. No account, no feed.
+  </p>
+
+  <dl class="strip">
+    <div><dt>Full name</dt><dd>Frankly: Cards for Connection</dd></div>
+    <div><dt>Released</dt><dd>22 Aug 2026</dd></div>
+    <div><dt>Price</dt><dd>Free</dd></div>
+    <div><dt>Decks</dt><dd>9</dd></div>
+    <div><dt>Cards</dt><dd>522</dd></div>
+    <div><dt>Locales</dt><dd>10</dd></div>
+  </dl>
+</header>
+
+<section>
+  <h2>In one line</h2>
+  <div class="prose">
+    <p>
+      Frankly is a pocket library of conversation card decks — you open a deck, and answer
+      one question at a time.
+    </p>
+  </div>
+</section>
+
+<section>
+  <h2>In one paragraph</h2>
+  <div class="prose">
+    <p>
+      Frankly turns dead air into real talk. It is a library of nine conversation card decks —
+      522 questions in all — played one card at a time by swiping, with a deeper follow-up
+      waiting behind any card you tap. There is a deck for a first date, for a decade in, for
+      the family dinner table, for a long-distance call, for a loud group, and for sitting
+      alone with a coffee. The first five cards of every deck are free, one whole deck is free,
+      and nothing asks you to make an account.
+    </p>
+  </div>
+</section>
+
+<section>
+  <h2>Three cards, as they actually appear</h2>
+  <div class="cards">
+    <div class="card c-fresh">
+      <q>What's the best compliment you've ever received?</q>
+      <div class="meta">Icebreakers · free deck</div>
+    </div>
+    <div class="card c-dusk">
+      <q>What did you think the first time you saw me?</q>
+      <div class="meta">Closer — for two</div>
+    </div>
+    <div class="card c-sand">
+      <q>What does your body need that your mind keeps overriding?</q>
+      <div class="meta">Sand &amp; Sage · solo</div>
+    </div>
+  </div>
+  <div class="prose">
+    <p style="color:var(--mute);font-size:15.5px">
+      Each deck carries its own palette, gradient, typeface and ambient motion. Opening a
+      different deck is meant to feel like walking into a different room, not filtering a list.
+    </p>
+  </div>
+</section>
+
+<section>
+  <h2>What makes it different</h2>
+  <div class="pillars">
+    <div class="pillar">
+      <div class="label">Craft</div>
+      <div>
+        <h3>Nine decks, eight bespoke visual worlds</h3>
+        <p>
+          Colour, gradient, typeface and ambient motion all change with the deck. The ambient
+          edge motion is a Metal-backed shader; the chrome adopts iOS 26 Liquid Glass, with
+          text contrast machine-verified in every theme, in light and dark.
+        </p>
+      </div>
+    </div>
+    <div class="pillar">
+      <div class="label">Reach</div>
+      <div>
+        <h3>All 522 cards in ten localizations</h3>
+        <p>
+          Not the interface only — every question and every follow-up is localized into ten
+          editions across nine languages: English, Spanish (Spain and Latin America), French,
+          German, Italian, Brazilian Portuguese, Japanese, Korean and Ukrainian. They are not
+          all at the same stage of review — see <a href="#limits">Limits</a>.
+        </p>
+      </div>
+    </div>
+    <div class="pillar">
+      <div class="label">Restraint</div>
+      <div>
+        <h3>No account. No feed. No tracking.</h3>
+        <p>
+          No sign-up, no streaks, no notifications you didn't ask for, and no network needed to
+          play. Progress, favourites and written reflections stay on the device. The app ships
+          with no advertising identifier and nothing declared under &ldquo;Data Used to Track You&rdquo;. The App&nbsp;Store listing declares what is collected: purchase history, anonymous product-interaction data, and crash diagnostics. Product analytics stays off until you opt in; crash reporting is a separate channel not covered by that prompt. Neither carries a card, an answer or a favourite.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>The decks</h2>
+  <div class="scroll">
+    <table>
+      <caption>Nine decks. One is free outright; every other deck opens its first five cards free.</caption>
+      <thead>
+        <tr><th scope="col">Deck</th><th scope="col">For</th><th scope="col">Cards</th><th scope="col">Price</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Icebreakers</td><td>A genuinely good free deck</td><td class="num">24</td><td class="num"><span class="free">Free</span></td></tr>
+        <tr><td>Deep Talk with (Almost) Strangers</td><td>Questions that fast-track real connection</td><td class="num">99</td><td class="num">$5.99</td></tr>
+        <tr><td>Closer — for two</td><td>Everyday intimacy and repair</td><td class="num">99</td><td class="num">$5.99</td></tr>
+        <tr><td>Family Table</td><td>Questions and activities, all ages</td><td class="num">60</td><td class="num">$3.99</td></tr>
+        <tr><td>The Miles Between</td><td>For love across the distance</td><td class="num">60</td><td class="num">$3.99</td></tr>
+        <tr><td>First Three Dates</td><td>Low-pressure early dating</td><td class="num">50</td><td class="num">$3.99</td></tr>
+        <tr><td>Sand &amp; Sage</td><td>Daily solo reflection</td><td class="num">50</td><td class="num">$3.99</td></tr>
+        <tr><td>Loud — for the group</td><td>Playful, second-round energy</td><td class="num">40</td><td class="num">$3.99</td></tr>
+        <tr><td>After the Storm</td><td>Gentle post-breakup reflection</td><td class="num">40</td><td class="num">$1.99</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section>
+  <h2>Fast facts</h2>
+  <div class="scroll">
+    <table>
+      <tbody>
+        <tr><th scope="row">Platform</th><td>iPhone · iOS 16.4 or later. Adopts iOS 26 Liquid Glass where the OS provides it, and steps down gracefully where it does not.</td></tr>
+        <tr><th scope="row">Released</th><td>22 August 2026</td></tr>
+        <tr><th scope="row">Price</th><td>Free to download. Decks $1.99–$5.99 one-time; All-Access $24.99/year with a 7-day free trial.</td></tr>
+        <tr><th scope="row">Languages</th><td>English · Spanish (ES) · Spanish (LatAm) · French · German · Italian · Portuguese (BR) · Japanese · Korean · Ukrainian</td></tr>
+        <tr><th scope="row">Age rating</th><td>17+ on the App Store, for “Frequent/Intense Mature/Suggestive Themes”. The rating covers the whole library, including the decks written for the family table.</td></tr>
+        <tr><th scope="row">Accounts</th><td>None. The app has no sign-up and no login.</td></tr>
+        <tr><th scope="row">On device</th><td>Answers, favourites and progress are written to an encrypted local store (256-bit key held in the iOS Keychain). They are never uploaded. The app&rsquo;s one network call is to RevenueCat, which handles purchases and unlock status and runs at launch; it never sees a card, an answer or a favourite.</td></tr>
+        <tr><th scope="row">Offline</th><td>Fully playable with no network connection.</td></tr>
+        <tr><th scope="row">Built with</th><td>React Native and Skia, using Metal-backed shaders for ambient motion</td></tr>
+        <tr><th scope="row">Developer</th><td>Farid Jafarli, independent</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section id="limits">
+  <h2>Limits, stated plainly</h2>
+  <div class="prose">
+    <p>
+      These are the things worth knowing before you write about it. We would rather you had them
+      from us than found them yourself.
+    </p>
+  </div>
+  <ul class="clean" style="margin-top:18px">
+    <li>
+      <strong>Translation quality varies by language.</strong> English is reviewed. Spanish, French
+      and Ukrainian have had a full editorial pass, with native sign-off still pending. German,
+      Italian, Japanese, Korean, Latin American Spanish and Brazilian Portuguese are machine
+      output awaiting native review — they ship because an imperfect translation of a question
+      is more useful than no question, and they will be revised.
+    </li>
+    <li>
+      <strong>iPhone only.</strong> It runs on iPad in iPhone compatibility mode, but it is not
+      designed or optimized for iPad, and there is no iPad or Mac version.
+    </li>
+    <li>
+      <strong>Rated 17+.</strong> Some decks are written for the family table; the App Store
+      rating applies to the library as a whole, and the store cannot rate a deck at a time.
+    </li>
+    <li>
+      <strong>The free tier is finite.</strong> Icebreakers is free in full — 24 cards — and every
+      other deck opens its first five cards. After that a deck is a one-time purchase.
+    </li>
+    <li>
+      <strong>VoiceOver works; large text does not.</strong> Screen-reader labelling was checked on
+      the running app by dumping the live accessibility tree — every element labelled across the
+      three screens tested, and the player announces &ldquo;Card 1 of 99&rdquo; before reading the
+      question. But at <em>every</em> iOS accessibility text size the question itself is cut off:
+      the card&rsquo;s prompt is sized from its character count rather than from the system text
+      scale, so the text grows and its container does not. At the largest setting the question
+      renders as three letters. That is a real defect, it is ours, and until it is fixed the app is
+      not usable at accessibility text sizes &mdash; which for a reading app is close to not usable
+      at all. No blind or low-vision user has tested it yet either.
+    </li>
+    <li>
+      <strong>It is a young app.</strong> Released 22 August 2026, version 1.0.0. There is no
+      download figure worth quoting, and we will not invent one.
+    </li>
+  </ul>
+</section>
+
+<section>
+  <h2>Links</h2>
+  <ul class="clean">
+    <li><a href="https://apps.apple.com/app/id6784455025">Frankly on the App Store</a></li>
+    <li><a href="https://faridjafarlee.github.io/frankly-legal/privacy/">Privacy policy</a></li>
+    <li><a href="https://faridjafarlee.github.io/frankly-legal/support/">Support</a></li>
+  </ul>
+  <p class="note" style="margin-top:24px">
+    <strong>Search for the full name, not &ldquo;Frankly&rdquo;.</strong> Several unrelated products use that word, including another app and a developer account on the App Store, so the string that finds this one is <strong>Frankly: Cards for Connection</strong> (App Store ID 6784455025). <strong>Press access and assets on request.</strong> Frankly is free to download, and the
+    first five cards of every deck are free — but reviewing it properly means seeing all nine
+    decks. <strong>Ask and we will send a code that unlocks the full library</strong>, redeemable
+    in the app under Settings → Redeem code. App icon, screenshots in all ten localizations and
+    a 26-second app preview are available too; say which sizes you need.
+  </p>
+</section>
+
+<footer>
+  <div class="wordmark">Frankly</div>
+  <p>
+    Frankly is an independent iPhone app by Farid Jafarli. It is for connection and reflection,
+    and it is not therapy or a substitute for professional support.
+  </p>
+  <p style="margin-top:14px">Press enquiries: <a href="mailto:farid.jafarlee@gmail.com">farid.jafarlee@gmail.com</a></p>
+</footer>
+
+</div>
+</body>
+</html>
